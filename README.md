@@ -1,73 +1,66 @@
 # OmniOne
 
-[한국어](#한국어) | [English](#english)
+한국어 | [English](README.en.md)
 
-## 한국어
+PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 하나. 일하다 보면 작은 프로그램이 자꾸 늘어납니다. OmniOne은 사무실에서 자주 쓰는 도구를 한데 모은 Windows 프로그램입니다.
 
-**문서 업무를 한 프로그램에서**
+![OmniOne 첫 화면](images/tools.png)
 
-PDF, 한글, 캡처, 이미지, 영상, 일정까지 설치 한 번으로 쓰는 Windows 프로그램입니다.
+**[다운로드](https://github.com/santoly1984/omnione/releases/latest)** (Windows 64비트) · [소개 페이지](https://notenworks.lovable.app/omnione)
 
-### 다운로드
+## 할 수 있는 일
 
-[최신 버전 내려받기](https://github.com/santoly1984/omnione/releases/latest) · [소개 페이지](https://notenworks.lovable.app/omnione)
+### PDF와 한글 문서
 
-Windows 64비트에서 쓸 수 있습니다.
+PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽을 뺄 수 있습니다. 쪽 번호와 워터마크 넣기, 암호 걸기, 용량 줄이기, 이미지로 바꾸기도 됩니다. HWP와 HWPX 파일은 한글이 없는 PC에서도 열어 보고 고칠 수 있습니다.
 
-### 기능
+![PDF 페이지 편집](images/pdf.png)
 
-| 기능 | 설명 |
-| --- | --- |
-| PDF 에디터 | 합치기, 나누기, 용량 줄이기 |
-| 한글 문서 | HWP와 HWPX 열고 고치기 |
-| 파일찾기 | 이름과 본문으로 찾기 |
-| 캡처 | 영역부터 긴 화면까지 |
-| 이미지 에디터 | 보정, 용량 줄이기, 배경 지우기 |
-| 플레이어 | 영상과 음악, 자막 |
-| 도장·사인·명판 | 이름만 넣어 이미지 만들기 |
-| 만능 계산기 | 부가세와 원천징수 계산 |
-| 스티커 메모 | 바탕화면에 붙이는 메모 |
-| 캘린더 | 일정 관리와 구글 캘린더 연동 |
+### 화면 캡처
 
-### 특징
+원하는 부분만 잘라 찍거나, 창 하나만 찍거나, 스크롤해야 보이는 긴 화면을 한 장으로 찍습니다. 찍은 그림은 바로 복사되므로 메신저나 문서에 붙여 넣으면 됩니다.
 
-- 문서와 사진은 내 PC 안에서 처리합니다.
-- 원본은 그대로 두고 결과는 새 파일로 저장합니다.
-- 관리자 권한 없이 설치합니다.
+![캡처한 화면](images/capture.png)
 
-## English
+### 사진 편집
 
-**All your document work in one app**
+자르기, 색 보정, 글자 넣기, 모자이크 같은 기본 편집을 할 수 있습니다. 배경을 지워 상품 사진을 만들거나, 메일에 첨부하기 좋게 여러 장의 용량을 한꺼번에 줄일 수도 있습니다.
 
-OmniOne is a Windows app for PDF, Hangul (HWP) documents, screen capture, images, video and schedules, all from a single install.
+![배경 지우기](images/cutout.png)
 
-### Download
+### 도장, 사인, 명판
 
-[Get the latest version](https://github.com/santoly1984/omnione/releases/latest) · [Website](https://notenworks.lovable.app/omnione)
+이름이나 회사명을 입력하면 도장 이미지가 만들어집니다. 글씨체와 테두리, 찍힌 느낌을 고른 뒤 배경이 투명한 그림으로 저장해 문서에 넣으면 됩니다.
 
-Runs on 64-bit Windows. The app itself is in Korean.
+![법인 도장 만들기](images/stamp.png)
 
-### Features
+### 일정과 메모
 
-| Feature | What it does |
-| --- | --- |
-| PDF editor | Merge, split and compress |
-| Hangul documents | Open and edit HWP and HWPX |
-| File search | Search by name and content |
-| Capture | From a region to a long scrolling page |
-| Image editor | Adjust, compress and remove backgrounds |
-| Player | Video, music and subtitles |
-| Stamps, signatures and nameplates | Create images from just a name |
-| Calculator | Korean VAT and withholding tax |
-| Sticky notes | Notes that stay on your desktop |
-| Calendar | Schedules with Google Calendar sync |
+달력에 일정을 적어 두고, 잊으면 안 되는 일은 메모로 바탕화면에 붙여 둡니다.
 
-### Highlights
+![캘린더](images/calendar.png)
 
-- Documents and photos are processed on your PC.
-- Originals stay untouched and results are saved as new files.
-- Installs without administrator rights.
+### 그 밖에
 
----
+- **파일찾기**: 파일 이름이나 문서 안의 내용으로 찾습니다.
+- **플레이어**: 영상과 음악을 재생하고 자막을 띄웁니다.
+- **계산기**: 부가세, 수수료, 원천징수(3.3%)를 바로 계산합니다.
 
-ⓒ 2027 NOTEN Co., LTD. · official@noten.im
+## 설치
+
+1. [다운로드 페이지](https://github.com/santoly1984/omnione/releases/latest)에서 `OmniOne-Setup`으로 시작하는 파일을 받습니다.
+2. 받은 파일을 실행합니다. 관리자 권한은 필요 없습니다.
+
+처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. 아직 코드 서명 인증서가 없어서 나오는 안내입니다. 이 페이지에서 받은 파일이 맞다면 **추가 정보**를 누르고 **실행**을 선택하세요.
+
+새 버전이 나오면 프로그램이 알아서 받아 두었다가 닫을 때 업데이트합니다. 원하지 않으면 설정에서 끌 수 있습니다.
+
+## 내 파일은 어디로 가나요?
+
+문서와 사진은 서버로 보내지 않고 내 PC에서 처리합니다. 작업한 결과는 새 파일로 저장하기 때문에 원본도 그대로 남습니다.
+
+## 문의
+
+쓰다가 불편한 점이나 오류가 있으면 [Issues](https://github.com/santoly1984/omnione/issues)에 남기거나 official@noten.im으로 메일을 보내 주세요.
+
+ⓒ NOTEN Co., LTD.
