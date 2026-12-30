@@ -18,7 +18,7 @@ Available in English, Korean and Japanese. You pick one when you install and can
 
 ### PDF and Hangul documents
 
-Merge and split PDFs, reorder pages, or drop the ones you don't need. You can also add page numbers and watermarks, set a password, reduce the file size, or turn pages into images. HWP and HWPX files, the formats used by Korea's Hangul word processor, open and can be edited without Hangul installed.
+Merge and split PDFs, reorder pages, or drop the ones you don't need. You can also add page numbers and watermarks, set a password, reduce the file size, or turn pages into images. When a page is zoomed in, hold Space and drag to move around. HWP and HWPX files, the formats used by Korea's Hangul word processor, open and can be edited without Hangul installed.
 
 ![Editing PDF pages](images/pdf.png)
 
