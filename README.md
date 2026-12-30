@@ -1,18 +1,24 @@
-# OmniOne
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png"><img src="images/logo.png" alt="mukmul" width="260"></picture>
+
+# 먹물
 
 한국어 | [English](README.en.md)
 
-PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 하나. 일하다 보면 작은 프로그램이 자꾸 늘어납니다. OmniOne은 사무실에서 자주 쓰는 도구를 한데 모은 Windows 프로그램입니다.
+PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 하나. 일하다 보면 작은 프로그램이 자꾸 늘어납니다. 먹물은 사무실에서 자주 쓰는 도구를 한데 모은 Windows 프로그램입니다.
 
-![OmniOne 첫 화면](images/tools.png)
+![먹물 첫 화면](images/tools.png)
 
-**[다운로드](https://github.com/santoly1984/omnione/releases/latest)** (Windows 64비트) · [소개 페이지](https://notenworks.lovable.app/omnione)
+**[다운로드](https://github.com/santoly1984/mukmul/releases/latest)** (Windows 64비트) · [소개 페이지](https://notenworks.lovable.app/mukmul)
+
+한국어, 영어, 일본어로 쓸 수 있습니다. 설치할 때 고르고, 설정에서 바꿀 수 있습니다.
+
+> OmniOne을 쓰고 있었다면 같은 프로그램입니다. 2.12.0부터 이름과 로고가 바뀌었고, 메모와 설정은 그대로 이어집니다.
 
 ## 할 수 있는 일
 
 ### PDF와 한글 문서
 
-PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽을 뺄 수 있습니다. 쪽 번호와 워터마크 넣기, 암호 걸기, 용량 줄이기, 이미지로 바꾸기도 됩니다. HWP와 HWPX 파일은 한글이 없는 PC에서도 열어 보고 고칠 수 있습니다.
+PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽을 뺄 수 있습니다. 쪽 번호와 워터마크 넣기, 암호 걸기, 용량 줄이기, 이미지로 바꾸기도 됩니다. HWP와 HWPX 파일은 한글이 없는 PC에서도 열어 보고 고칠 수 있습니다. 여러 문서를 열면 탭으로 나란히 놓입니다.
 
 ![PDF 페이지 편집](images/pdf.png)
 
@@ -24,7 +30,7 @@ PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽�
 
 ### 사진 편집
 
-자르기, 색 보정, 글자 넣기, 모자이크 같은 기본 편집을 할 수 있습니다. 배경을 지워 상품 사진을 만들거나, 메일에 첨부하기 좋게 여러 장의 용량을 한꺼번에 줄일 수도 있습니다.
+자르기, 색 보정, 글자 넣기, 모자이크 같은 기본 편집을 할 수 있습니다. 배경을 지워 상품 사진을 만들거나, 메일에 첨부하기 좋게 여러 장의 용량을 한꺼번에 줄일 수도 있습니다. 다 고친 사진은 PDF로도 저장됩니다.
 
 ![배경 지우기](images/cutout.png)
 
@@ -48,7 +54,7 @@ PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽�
 
 ## 설치
 
-1. [다운로드 페이지](https://github.com/santoly1984/omnione/releases/latest)에서 `OmniOne-Setup`으로 시작하는 파일을 받습니다.
+1. [다운로드 페이지](https://github.com/santoly1984/mukmul/releases/latest)에서 `Mukmul-Setup`으로 시작하는 파일을 받습니다.
 2. 받은 파일을 실행합니다. 관리자 권한은 필요 없습니다.
 
 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. 아직 코드 서명 인증서가 없어서 나오는 안내입니다. 이 페이지에서 받은 파일이 맞다면 **추가 정보**를 누르고 **실행**을 선택하세요.
@@ -61,6 +67,6 @@ PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽�
 
 ## 문의
 
-쓰다가 불편한 점이나 오류가 있으면 [Issues](https://github.com/santoly1984/omnione/issues)에 남기거나 official@noten.im으로 메일을 보내 주세요.
+쓰다가 불편한 점이나 오류가 있으면 [Issues](https://github.com/santoly1984/mukmul/issues)에 남기거나 official@noten.im으로 메일을 보내 주세요.
 
 ⓒ NOTEN Co., LTD.

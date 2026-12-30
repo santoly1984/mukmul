@@ -1,14 +1,18 @@
-# OmniOne
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png"><img src="images/logo.png" alt="mukmul" width="260"></picture>
+
+# Mukmul
 
 [한국어](README.md) | English
 
-One app to merge PDFs, another for screenshots, one more to shrink photos. Small utilities pile up quickly. OmniOne puts the ones you reach for at work into a single Windows app.
+One app to merge PDFs, another for screenshots, one more to shrink photos. Small utilities pile up quickly. Mukmul puts the ones you reach for at work into a single Windows app.
 
-![OmniOne home screen](images/tools.png)
+![Mukmul home screen](images/tools.png)
 
-**[Download](https://github.com/santoly1984/omnione/releases/latest)** (64-bit Windows) · [Website](https://notenworks.lovable.app/omnione)
+**[Download](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit Windows) · [Website](https://notenworks.lovable.app/mukmul)
 
-The app's menus are in Korean for now.
+Available in English, Korean and Japanese. You pick one when you install and can change it later in the settings.
+
+> Mukmul is the new name for OmniOne, starting with version 2.12.0. Your notes and settings carry over.
 
 ## What you can do
 
@@ -46,16 +50,16 @@ Keep your schedule in the calendar, and stick notes on the desktop for things yo
 
 - **File search**: find files by name or by what's written inside them.
 - **Player**: play videos and music, with subtitles.
-- **Calculator**: work out Korean VAT, fees and withholding tax (3.3%).
+- **Calculator**: work out sales tax or VAT, fees and withholding. Korean and Japanese rates are built in; elsewhere, enter your own.
 
 ## Installing
 
-1. Get the file starting with `OmniOne-Setup` from the [download page](https://github.com/santoly1984/omnione/releases/latest).
+1. Get the file starting with `Mukmul-Setup` from the [download page](https://github.com/santoly1984/mukmul/releases/latest).
 2. Run it. You don't need administrator rights.
 
 Windows may show a "Windows protected your PC" message the first time, because the installer isn't code-signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
-OmniOne downloads new versions on its own and updates when you close it. You can turn this off in the settings.
+Mukmul downloads new versions on its own and updates when you close it. You can turn this off in the settings.
 
 ## Where do my files go?
 
@@ -63,6 +67,6 @@ Nowhere. Documents and photos are processed on your PC, not on a server. Results
 
 ## Contact
 
-Found a bug, or something that gets in your way? Open an [issue](https://github.com/santoly1984/omnione/issues) or write to official@noten.im.
+Found a bug, or something that gets in your way? Open an [issue](https://github.com/santoly1984/mukmul/issues) or write to official@noten.im.
 
 ⓒ NOTEN Co., LTD.
