@@ -51,6 +51,7 @@ Keep your schedule in the calendar, and stick notes on the desktop for things yo
 - **File search**: find files by name or by what's written inside them.
 - **Player**: play videos and music, with subtitles.
 - **Calculator**: work out sales tax or VAT, fees and withholding. Korean and Japanese rates are built in; elsewhere, enter your own.
+- **Use it from an AI app**: if you have Claude, ChatGPT, Gemini or Grok Build installed, you can ask it to merge a PDF or convert images. Turn it on in the settings first.
 
 ## Installing
 
@@ -63,7 +64,9 @@ Mukmul downloads new versions on its own and updates when you close it. You can 
 
 ## Where do my files go?
 
-Nowhere. Documents and photos are processed on your PC, not on a server. Results are saved as new files, so your originals stay as they were.
+Documents and photos are processed on your PC, not on a server. Results are saved as new files, so your originals stay as they were.
+
+The one exception is the AI connection, which is off by default. If you turn it on and ask an AI to read a document, that document's text goes to the AI you asked.
 
 ## Contact
 
