@@ -4,11 +4,11 @@
 
 한국어 | [English](README.en.md)
 
-PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 하나. 일하다 보면 작은 프로그램이 자꾸 늘어납니다. 먹물은 사무실에서 자주 쓰는 도구를 한데 모은 Windows 프로그램입니다.
+PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 하나. 일하다 보면 작은 프로그램이 자꾸 늘어납니다. 먹물은 사무실에서 자주 쓰는 도구를 한데 모은 프로그램이고, Windows와 맥에서 쓸 수 있습니다.
 
 ![먹물 첫 화면](images/tools.png)
 
-**[다운로드](https://github.com/santoly1984/mukmul/releases/latest)** (Windows 64비트) · [소개 페이지](https://notenworks.lovable.app/mukmul)
+**[Windows용 다운로드](https://github.com/santoly1984/mukmul/releases/latest)** (64비트) · **[맥용 다운로드](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple 칩, macOS 14 이상) · [소개 페이지](https://notenworks.lovable.app/mukmul)
 
 한국어, 영어, 일본어로 쓸 수 있습니다. 설치할 때 고르고, 설정에서 바꿀 수 있습니다.
 
@@ -55,10 +55,23 @@ PDF를 합치고 나누거나, 페이지 순서를 바꾸고 필요 없는 쪽�
 
 ## 설치
 
+### Windows
+
 1. [다운로드 페이지](https://github.com/santoly1984/mukmul/releases/latest)에서 `Mukmul-Setup`으로 시작하는 파일을 받습니다.
 2. 받은 파일을 실행합니다. 관리자 권한은 필요 없습니다.
 
 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. 아직 코드 서명 인증서가 없어서 나오는 안내입니다. 이 페이지에서 받은 파일이 맞다면 **추가 정보**를 누르고 **실행**을 선택하세요.
+
+### 맥
+
+M1 이후의 Apple 칩이 들어간 맥과 macOS 14 이상이 필요합니다. 인텔 맥에서는 쓸 수 없습니다.
+
+1. [맥용 다운로드 페이지](https://github.com/santoly1984/mukmul/releases/tag/mac)에서 이름이 `.dmg`로 끝나는 파일을 받습니다.
+2. 받은 파일을 열고 먹물을 응용 프로그램 폴더로 옮깁니다.
+
+먹물이 열리지 않으면 시스템 설정의 **개인정보 보호 및 보안**에서 **그래도 열기**를 누르세요. 처음 캡처할 때는 화면 기록 권한을 물어봅니다.
+
+### 업데이트
 
 새 버전이 나오면 프로그램이 알아서 받아 두었다가 닫을 때 업데이트합니다. 원하지 않으면 설정에서 끌 수 있습니다.
 

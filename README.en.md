@@ -4,11 +4,11 @@
 
 [한국어](README.md) | English
 
-One app to merge PDFs, another for screenshots, one more to shrink photos. Small utilities pile up quickly. Mukmul puts the ones you reach for at work into a single Windows app.
+One app to merge PDFs, another for screenshots, one more to shrink photos. Small utilities pile up quickly. Mukmul puts the ones you reach for at work into a single app for Windows and Mac.
 
 ![Mukmul home screen](images/tools.png)
 
-**[Download](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit Windows) · [Website](https://notenworks.lovable.app/mukmul)
+**[Download for Windows](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit) · **[Download for Mac](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple silicon, macOS 14 or later) · [Website](https://notenworks.lovable.app/mukmul)
 
 Available in English, Korean and Japanese. You pick one when you install and can change it later in the settings.
 
@@ -55,10 +55,23 @@ Keep your schedule in the calendar, and stick notes on the desktop for things yo
 
 ## Installing
 
+### Windows
+
 1. Get the file starting with `Mukmul-Setup` from the [download page](https://github.com/santoly1984/mukmul/releases/latest).
 2. Run it. You don't need administrator rights.
 
 Windows may show a "Windows protected your PC" message the first time, because the installer isn't code-signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+
+### Mac
+
+You need a Mac with Apple silicon (M1 or later) and macOS 14 or later. Intel Macs aren't supported.
+
+1. Get the `.dmg` file from the [Mac download page](https://github.com/santoly1984/mukmul/releases/tag/mac).
+2. Open it and move Mukmul to your Applications folder.
+
+If Mukmul won't open, go to **Privacy & Security** in System Settings and choose **Open Anyway**. macOS asks for screen recording permission the first time you capture.
+
+### Updates
 
 Mukmul downloads new versions on its own and updates when you close it. You can turn this off in the settings.
 
