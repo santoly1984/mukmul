@@ -8,7 +8,7 @@ One app to merge PDFs, another for screenshots, one more to shrink photos. Small
 
 ![Mukmul home screen](images/tools.png)
 
-**[Download for Windows](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit) · **[Download for Mac](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple silicon, macOS 14 or later) · [Website](https://notenworks.lovable.app/mukmul)
+**[Download for Windows](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit) · **[Download for Mac](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple silicon, macOS 14 or later) · [Website](https://noten.im/inapp/mukmul)
 
 Available in English, Korean and Japanese. You pick one when you install and can change it later in the settings.
 

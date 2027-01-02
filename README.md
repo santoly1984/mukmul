@@ -8,7 +8,7 @@ PDF 합치려고 하나, 캡처하려고 하나, 사진 용량 줄이려고 또 
 
 ![먹물 첫 화면](images/tools.png)
 
-**[Windows용 다운로드](https://github.com/santoly1984/mukmul/releases/latest)** (64비트) · **[맥용 다운로드](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple 칩, macOS 14 이상) · [소개 페이지](https://notenworks.lovable.app/mukmul)
+**[Windows용 다운로드](https://github.com/santoly1984/mukmul/releases/latest)** (64비트) · **[맥용 다운로드](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple 칩, macOS 14 이상) · [소개 페이지](https://noten.im/inapp/mukmul)
 
 한국어, 영어, 일본어로 쓸 수 있습니다. 설치할 때 고르고, 설정에서 바꿀 수 있습니다.
 
