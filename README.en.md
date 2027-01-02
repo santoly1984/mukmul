@@ -1,88 +1,99 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png"><img src="images/logo.png" alt="mukmul" width="260"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png"><img src="images/logo.png" alt="Mukmul" width="260"></picture>
 
-# Mukmul
+### [Download for Windows](https://github.com/santoly1984/mukmul/releases/latest) &nbsp;·&nbsp; [Download for Mac](https://github.com/santoly1984/mukmul/releases/tag/mac)
 
-[한국어](README.md) | English
+Windows 64-bit / macOS 14 or later, Apple silicon
 
-One app to merge PDFs, another for screenshots, one more to shrink photos. Small utilities pile up quickly. Mukmul puts the ones you reach for at work into a single app for Windows and Mac.
+[한국어](README.md) · English · [Website](https://noten.im/inapp/mukmul)
+
+<br>
+
+Mukmul is a desktop app for everyday office work: PDFs, screen captures, photos, a calculator and a calendar in one place. The name is Korean for the ink you write with.
 
 ![Mukmul home screen](images/tools.png)
 
-**[Download for Windows](https://github.com/santoly1984/mukmul/releases/latest)** (64-bit) · **[Download for Mac](https://github.com/santoly1984/mukmul/releases/tag/mac)** (Apple silicon, macOS 14 or later) · [Website](https://noten.im/inapp/mukmul)
+## Why I made it
 
-Available in English, Korean and Japanese. You pick one when you install and can change it later in the settings.
+I used to keep a separate program for each of these jobs. They worked well enough on their own. What wore me down was closing ads every time one opened, then switching to the next. So I put the ones I use most into a single app.
 
-> Mukmul is the new name for OmniOne, starting with version 2.12.0. Your notes and settings carry over.
+None of these tools is a new invention. Mukmul takes features you already know from other programs and adds the small things I kept missing at work.
 
-## What you can do
+Mukmul has ad space too. Ads appear only if you agree to see them, and never while a document, photo or video is open.
 
-### PDF and Hangul documents
+## PDFs and Hangul documents
 
-Merge and split PDFs, reorder pages, or drop the ones you don't need. You can also add page numbers and watermarks, set a password, reduce the file size, or turn pages into images. When a page is zoomed in, hold Space and drag to move around. HWP and HWPX files, the formats used by Korea's Hangul word processor, open and can be edited without Hangul installed.
+Lay the pages out, drag them into order and drop the ones you don't need. You can merge and split files, number the pages, add a watermark, set a password or bring the file size down. Zoomed in on a drawing or a wide table? Hold Space and drag to move around.
+
+Mukmul also opens and edits HWP and HWPX, the formats Korean offices and government agencies use, without the Hangul word processor installed.
 
 ![Editing PDF pages](images/pdf.png)
 
-### Screen capture
+## Screen capture
 
-Capture part of the screen, a single window, or a long page that needs scrolling. The picture is copied right away, so you can paste it straight into a chat or document.
+Tooltips and hover menus vanish the moment you move the mouse away to capture them. That's what the timer is for. Set it to 3, 5 or 10 seconds, bring the menu up and hold still until the shot is taken.
+
+You can also grab part of the screen or a single window. For a web page that doesn't fit, Mukmul scrolls down and stitches it into one image. Every capture is copied as you take it, ready to paste into a chat.
 
 ![A finished capture](images/capture.png)
 
-### Photo editing
+## Photos
 
-Crop, adjust colors, add text, or blur things out. You can also remove the background for a product photo, or shrink a whole batch of pictures before emailing them.
+Cut the background out of a product shot, then brush away any edges it missed. Blur a phone number before you share a picture.
+
+If a site only takes files under a certain size, type the limit, such as 500 KB or 1 MB. Mukmul shrinks one photo or a whole batch to fit.
 
 ![Removing a background](images/cutout.png)
 
-### Stamps, signatures and nameplates
+## Stamps and signatures
 
-Korean paperwork often calls for a stamp. Type a name or company, pick the lettering, border and ink texture, and save it as a transparent image to place in your document.
+In Korea, a company seal still goes on quotes and contracts. Seals made on a computer tend to look too perfect, like clip art dropped on the page. In Mukmul you can choose light ink, a half-faint side, bleeding or blots, and set how strong it is. Press **Stamp again** and the ink lands a little differently, as it would on paper.
 
-![Making a company stamp](images/stamp.png)
+Company and personal seals, nameplates and signatures all save with a transparent background, so you can place them straight on a document.
 
-### Calendar and notes
+![Making a company seal](images/stamp.png)
 
-Keep your schedule in the calendar, and stick notes on the desktop for things you can't forget.
+## Calculator
+
+It does the sums people usually work out by hand and then check twice.
+
+- **VAT**: split a total into the net amount and the tax.
+- **Withholding**: see what's left after tax, or start from the amount someone should receive and work back to what you need to pay.
+- **Fees**: see the fee, the tax on it and what remains.
+
+Korean and Japanese rates are built in. For other countries, type in your own. Past results stay in a list so you can reuse them, and the calculator can float in a small window beside your work.
+
+## Calendar and notes
+
+Put appointments in the calendar. Stick today's must-do on the desktop as a note, and pin it if you want it to stay above other windows. Notes you delete by mistake can be restored from the trash.
 
 ![Calendar](images/calendar.png)
 
-### Also included
+## A few more things
 
-- **File search**: find files by name or by what's written inside them.
-- **Player**: play videos and music, with subtitles.
-- **Calculator**: work out sales tax or VAT, fees and withholding. Korean and Japanese rates are built in; elsewhere, enter your own.
-- **Use it from an AI app**: if you have Claude, ChatGPT, Gemini or Grok Build installed, you can ask it to merge a PDF or convert images. Turn it on in the settings first.
+- Forgot the file name? Search for words inside the document.
+- The player runs video and music, and lets you nudge subtitles that are out of sync.
+- If Claude, ChatGPT, Gemini or Grok Build is installed on your computer, you can ask it to "merge these PDFs" and Mukmul does the work. Turn this on in the settings first.
 
 ## Installing
 
-### Windows
+**Windows**<br>
+Download the file that starts with `Mukmul-Setup` and run it. You don't need administrator rights. The installer isn't code-signed yet, so Windows may say it protected your PC. If you got the file from this repository, choose **More info**, then **Run anyway**.
 
-1. Get the file starting with `Mukmul-Setup` from the [download page](https://github.com/santoly1984/mukmul/releases/latest).
-2. Run it. You don't need administrator rights.
+**Mac**<br>
+Open the `.dmg` and move Mukmul to your Applications folder. If it won't open, go to **Privacy & Security** in System Settings and choose **Open Anyway**. macOS asks for screen recording permission the first time you capture. Intel Macs aren't supported.
 
-Windows may show a "Windows protected your PC" message the first time, because the installer isn't code-signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+Updates download by themselves and install when you close the app. You can turn that off. Your notes and settings stay put either way. The app runs in English, Korean and Japanese.
 
-### Mac
+## What happens to my files?
 
-You need a Mac with Apple silicon (M1 or later) and macOS 14 or later. Intel Macs aren't supported.
+They stay on your computer. Mukmul doesn't upload documents or photos to a server, and it saves edits as a new file, so the original never changes.
 
-1. Get the `.dmg` file from the [Mac download page](https://github.com/santoly1984/mukmul/releases/tag/mac).
-2. Open it and move Mukmul to your Applications folder.
-
-If Mukmul won't open, go to **Privacy & Security** in System Settings and choose **Open Anyway**. macOS asks for screen recording permission the first time you capture.
-
-### Updates
-
-Mukmul downloads new versions on its own and updates when you close it. You can turn this off in the settings.
-
-## Where do my files go?
-
-Documents and photos are processed on your PC, not on a server. Results are saved as new files, so your originals stay as they were.
-
-The one exception is the AI connection, which is off by default. If you turn it on and ask an AI to read a document, that document's text goes to the AI you asked.
+The AI connection is the exception. If you turn it on and ask an AI to read a document, the text is sent to that AI. It's off until you switch it on.
 
 ## Contact
 
-Found a bug, or something that gets in your way? Open an [issue](https://github.com/santoly1984/mukmul/issues) or write to official@noten.im.
+Found a bug, or missing a feature? Open an [issue](https://github.com/santoly1984/mukmul/issues) or write to official@noten.im.
+
+Mukmul used to be called OmniOne. If you're coming from it, your notes and settings carry over.
 
 ⓒ NOTEN Co., LTD.
