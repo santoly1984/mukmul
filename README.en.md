@@ -59,6 +59,7 @@ It does the sums people usually work out by hand and then check twice.
 - **VAT**: split a total into the net amount and the tax.
 - **Withholding**: see what's left after tax, or start from the amount someone should receive and work back to what you need to pay.
 - **Fees**: see the fee, the tax on it and what remains.
+- **Wages**: take-home pay, severance and weekly holiday pay under Korean law. This one shows up only when the app is in Korean.
 
 Korean and Japanese rates are built in. For other countries, type in your own. Past results stay in a list so you can reuse them, and the calculator can float in a small window beside your work.
 
@@ -67,6 +68,22 @@ Korean and Japanese rates are built in. For other countries, type in your own. P
 Put appointments in the calendar. Stick today's must-do on the desktop as a note, and pin it if you want it to stay above other windows. Notes you delete by mistake can be restored from the trash.
 
 ![Calendar](images/calendar.png)
+
+## D-Day
+
+Add a deadline, an exam or an anniversary and Mukmul counts the days. Put it on the desktop and you see just the number. Move the mouse over it and the date and progress open up. You can pick where it sits and how it looks, or stack several together.
+
+Your D-Days also show up in the calendar. If you have connected Google Calendar, turn on the switch on the calendar sync page to show them there as well.
+
+![D-Day](images/dday.png)
+
+## On a break
+
+There's a ladder draw, a wheel, a block game and chess. The ladder is handy for deciding who presents first or who buys lunch, and you can add lines of your own before anyone goes down.
+
+![Ladder draw](images/ladder.png)
+
+D-Day, the games and the wage calculator are in the Windows version only for now.
 
 ## A few more things
 
