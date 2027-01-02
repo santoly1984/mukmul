@@ -83,8 +83,6 @@ There's a ladder draw, a wheel, a block game and chess. The ladder is handy for 
 
 ![Ladder draw](images/ladder.png)
 
-D-Day, the games and the wage calculator are in the Windows version only for now.
-
 ## A few more things
 
 - Forgot the file name? Search for words inside the document.
