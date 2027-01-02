@@ -71,7 +71,7 @@ Put appointments in the calendar. Stick today's must-do on the desktop as a note
 
 ## D-Day
 
-Add a deadline, an exam or an anniversary and Mukmul counts the days. Put it on the desktop and you see just the number. Move the mouse over it and the date and progress open up. You can pick where it sits and how it looks, or stack several together.
+Add a deadline, an exam or an anniversary and Mukmul counts the days. Put it on the desktop and you see just the number. Move the mouse over it and the date and progress open up. You can pick where it sits and how it looks, or stack several together. If you want it out of the way, set the size to Minimal and only a dot and the number stay.
 
 Your D-Days also show up in the calendar. If you have connected Google Calendar, turn on the switch on the calendar sync page to show them there as well.
 
