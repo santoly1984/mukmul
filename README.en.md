@@ -65,7 +65,7 @@ Korean and Japanese rates are built in. For other countries, type in your own. P
 
 ## Calendar and notes
 
-Put appointments in the calendar. Stick today's must-do on the desktop as a note, and pin it if you want it to stay above other windows. Notes you delete by mistake can be restored from the trash.
+Put appointments in the calendar. Stick today's must-do on the desktop as a note, and pin it if you want it to stay above other windows. Fold it and only the title stays until you point at it. Notes you delete by mistake can be restored from the trash.
 
 ![Calendar](images/calendar.png)
 
