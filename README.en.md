@@ -79,7 +79,7 @@ Your D-Days also show up in the calendar. If you have connected Google Calendar,
 
 ## On a break
 
-There's a ladder draw, a wheel, a block game and chess. The ladder is handy for deciding who presents first or who buys lunch, and you can add lines of your own before anyone goes down.
+There's a ladder draw, a wheel, a block game and chess. The ladder is handy for deciding who presents first or who buys lunch, and the results are shuffled and hidden until someone gets there. Before anyone goes down you can add lines of your own, slanted ones too.
 
 ![Ladder draw](images/ladder.png)
 
